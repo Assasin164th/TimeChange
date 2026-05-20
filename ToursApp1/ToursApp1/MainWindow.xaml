@@ -1,0 +1,87 @@
+﻿<Window x:Class="ToursApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ToursApp1"
+        xmlns:sys="clr-namespace:System;assembly=mscorlib"
+        mc:Ignorable="d"
+        Title="Путешествие по России" Height="600" Width="1000" MinHeight="600" MinWidth="1000">
+
+    <Window.Resources>
+        <sys:String x:Key="NullImage">
+            pack://application:,,,/Resources/picture.png
+        </sys:String> 
+    </Window.Resources>
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="5*"/>
+            <RowDefinition Height="0.5*"/>
+        </Grid.RowDefinitions>
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="5*"></ColumnDefinition>
+                <ColumnDefinition Width="5*"></ColumnDefinition>
+                <ColumnDefinition Width="5*"></ColumnDefinition>
+                <ColumnDefinition Width="5*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <UniformGrid Grid.ColumnSpan="2" Columns="1" Rows="1">
+                <Image Source="/Resources/Logo.png"/>
+            </UniformGrid>
+            <UniformGrid Grid.ColumnSpan="2" Columns="1" Rows="3">
+                <Label Content="Введите текст для поиска:" HorizontalAlignment="Right" VerticalAlignment="Center"></Label>
+                <Label Content="Выберите тип: " HorizontalAlignment="Right" VerticalAlignment="Center"></Label>
+            </UniformGrid>
+            <UniformGrid Grid.Column="2" Columns="1" Rows="3">
+                <TextBox x:Name="TxtFindTourName" TextChanged="TxtFindTourName_TextChanged" Height="30" Width="200" HorizontalAlignment="Left"/>
+                <ComboBox x:Name="CmbType" SelectionChanged="CmbType_SelectionChanged" Height="30" Width="200" HorizontalAlignment="Left" DisplayMemberPath="Name"/>
+                <CheckBox x:Name="ChbActual" Checked="ChbActual_Checked" Content="только актуальные туры" Unchecked="ChbActual_Unchecked" Height="30" Width="200" HorizontalAlignment="Left"/>
+            </UniformGrid>
+        </Grid>
+        <ListView Grid.Row="1" x:Name="ListTours" HorizontalAlignment="Center" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+            <ListView.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <WrapPanel>
+
+                    </WrapPanel>
+                </ItemsPanelTemplate>
+            </ListView.ItemsPanel>
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border BorderThickness="1" BorderBrush="Black">
+                        <Grid Width="300" Height="200">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"></RowDefinition>
+                                <RowDefinition Height="5*"></RowDefinition>
+                                <RowDefinition Height="Auto"></RowDefinition>
+                                <RowDefinition Height="Auto"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="0" Text="{Binding Name}"></TextBlock>
+                            <Image HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="1" Source="{Binding ImgPath, FallbackValue={StaticResource NullImage}}"></Image>
+                            <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="2" Text="{Binding FullViewPrice}"></TextBlock>
+                            <UniformGrid Grid.Row="3" Rows="1" Columns="2">
+                                <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Text="{Binding State}"
+                               Foreground="{Binding colorBrush}"></TextBlock>
+                                <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Text="{Binding FullTicketCount}"></TextBlock>
+                            </UniformGrid>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <Button Grid.Row="2" Grid.Column="0" Content="Отели" VerticalAlignment="Center" HorizontalAlignment="Right" x:Name="BtnShowHotelWindow" 
+                    Click="BtnShowHotelWindow_Click" Width="100" Height="30" FontSize="18" FontWeight="Bold" Margin="0,0,10,0"/>
+            <Button Grid.Row="2" Grid.Column="1" Content="Отзывы" VerticalAlignment="Center" HorizontalAlignment="Left" x:Name="BtnShowComments" 
+                    Click="BtnShowComments_Click" Width="100" Height="30" FontSize="18" FontWeight="Bold" Margin="10,0,0,0"/>
+        </Grid>
+
+    </Grid>
+</Window>

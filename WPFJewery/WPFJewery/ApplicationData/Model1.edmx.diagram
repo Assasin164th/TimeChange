@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="a943e72871b147d69a5c46a53826b8e7" Name="Diagram1" ZoomLevel="82">
+        <EntityTypeShape EntityType="JewelryStoreModel.Order" Width="1.5" PointX="3" PointY="9.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="JewelryStoreModel.OrderProduct" Width="1.5" PointX="5.25" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="JewelryStoreModel.PointDelivery" Width="1.5" PointX="0.75" PointY="9.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="JewelryStoreModel.Product" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="JewelryStoreModel.ProductCategory" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="JewelryStoreModel.ProductManufacturer" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="JewelryStoreModel.Provider" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="JewelryStoreModel.Role" Width="1.5" PointX="5.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="JewelryStoreModel.Statuts" Width="1.5" PointX="0.75" PointY="11.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="JewelryStoreModel.sysdiagrams" Width="1.5" PointX="7.75" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="JewelryStoreModel.User" Width="1.5" PointX="8" PointY="7.25" IsExpanded="true" />
+        <AssociationConnector Association="JewelryStoreModel.FK__OrderProd__Order__403A8C7D" ManuallyRouted="false" />
+        <AssociationConnector Association="JewelryStoreModel.FK_Order_PointDelivery" ManuallyRouted="false" />
+        <AssociationConnector Association="JewelryStoreModel.FK_Order_Statuts" ManuallyRouted="false" />
+        <AssociationConnector Association="JewelryStoreModel.FK__OrderProd__Produ__412EB0B6" ManuallyRouted="false" />
+        <AssociationConnector Association="JewelryStoreModel.FK_Product_ProductCategory" ManuallyRouted="false" />
+        <AssociationConnector Association="JewelryStoreModel.FK_Product_ProductManufacturer" ManuallyRouted="false" />
+        <AssociationConnector Association="JewelryStoreModel.FK_Product_Provider" ManuallyRouted="false" />
+        <AssociationConnector Association="JewelryStoreModel.FK__User__UserRole__398D8EEE" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

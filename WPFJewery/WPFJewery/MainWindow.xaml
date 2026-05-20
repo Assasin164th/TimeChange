@@ -1,0 +1,39 @@
+﻿<Window x:Class="WPFJewery.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPFJewery"
+        mc:Ignorable="d"
+        Title="OOO Ювелир" Height="400" Width="400">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1*"/>
+            <RowDefinition Height="3*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" VerticalAlignment="Center" Margin="5,0,0,0" HorizontalAlignment="Center">
+            <Image Source="/Resources/logo.png" Margin="5"/>
+            <TextBlock Text="Окно авторизации" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="24" Margin="5"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Orientation="Vertical" Margin="0,0,0,20" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="Введите логин:" Margin="5" FontSize="10"/>
+            <TextBox x:Name="txtLogin" Width="200" FontSize="10" Margin="5"/>
+            <TextBlock Text="Введите пароль:" Margin="5" FontSize="10"/>
+            <PasswordBox x:Name="txtPass" Width="200" FontSize="10" Margin="5"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <TextBlock x:Name="txtCap" Width="95" FontSize="10" Margin="5" Visibility="Collapsed"/>
+                <TextBox x:Name="txtCap2" Width="95" FontSize="10" Margin="5" Visibility="Collapsed"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button x:Name="btnCapcha" Content="Показать" Width="95" FontSize="10" Height="100" Click="btnCapcha_Click" Visibility="Collapsed" Margin="5"/>
+                <Button x:Name="btnProver" Content="Проверить" Width="95" FontSize="10" Height="100" Margin="5" Visibility="Collapsed" Click="btnProver_Click"/>
+            </StackPanel>
+
+            <Button x:Name="btnLog" Content="Авторизоваться" Width="200" Margin="0,5,0,0" FontSize="10" Height="30" Click="btnLog_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

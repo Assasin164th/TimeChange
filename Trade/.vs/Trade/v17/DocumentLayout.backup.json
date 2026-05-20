@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Last Guardian\\source\\repos\\Trade\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{956C2D2B-0428-485C-BD3F-9715E33A342D}|Trade\\Trade.csproj|c:\\users\\last guardian\\source\\repos\\trade\\trade\\classes\\appconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956C2D2B-0428-485C-BD3F-9715E33A342D}|Trade\\Trade.csproj|solutionrelative:trade\\classes\\appconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956C2D2B-0428-485C-BD3F-9715E33A342D}|Trade\\Trade.csproj|c:\\users\\last guardian\\source\\repos\\trade\\trade\\productwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{956C2D2B-0428-485C-BD3F-9715E33A342D}|Trade\\Trade.csproj|solutionrelative:trade\\productwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956C2D2B-0428-485C-BD3F-9715E33A342D}|Trade\\Trade.csproj|C:\\Users\\Last Guardian\\source\\repos\\Trade\\trade\\productwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{956C2D2B-0428-485C-BD3F-9715E33A342D}|Trade\\Trade.csproj|solutionrelative:trade\\productwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956C2D2B-0428-485C-BD3F-9715E33A342D}|Trade\\Trade.csproj|C:\\Users\\Last Guardian\\source\\repos\\Trade\\trade\\windowproduct.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956C2D2B-0428-485C-BD3F-9715E33A342D}|Trade\\Trade.csproj|solutionrelative:trade\\windowproduct.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956C2D2B-0428-485C-BD3F-9715E33A342D}|Trade\\Trade.csproj|C:\\Users\\Last Guardian\\source\\repos\\Trade\\trade\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956C2D2B-0428-485C-BD3F-9715E33A342D}|Trade\\Trade.csproj|solutionrelative:trade\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956C2D2B-0428-485C-BD3F-9715E33A342D}|Trade\\Trade.csproj|C:\\Users\\Last Guardian\\source\\repos\\Trade\\trade\\windowproduct.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{956C2D2B-0428-485C-BD3F-9715E33A342D}|Trade\\Trade.csproj|solutionrelative:trade\\windowproduct.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppConnect.cs",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Trade\\Trade\\classes\\AppConnect.cs",
+              "RelativeDocumentMoniker": "Trade\\classes\\AppConnect.cs",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Trade\\Trade\\classes\\AppConnect.cs",
+              "RelativeToolTip": "Trade\\classes\\AppConnect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T16:26:34.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Trade\\Trade\\ProductWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Trade\\ProductWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Trade\\Trade\\ProductWindow.xaml.cs",
+              "RelativeToolTip": "Trade\\ProductWindow.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAEUAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T11:41:47.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Trade\\Trade\\ProductWindow.xaml",
+              "RelativeDocumentMoniker": "Trade\\ProductWindow.xaml",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Trade\\Trade\\ProductWindow.xaml",
+              "RelativeToolTip": "Trade\\ProductWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-05T11:41:00.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Trade\\Trade\\Product.cs",
+              "RelativeDocumentMoniker": "Trade\\Product.cs",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Trade\\Trade\\Product.cs",
+              "RelativeToolTip": "Trade\\Product.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:23:14.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WindowProduct.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Trade\\Trade\\WindowProduct.xaml.cs",
+              "RelativeDocumentMoniker": "Trade\\WindowProduct.xaml.cs",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Trade\\Trade\\WindowProduct.xaml.cs",
+              "RelativeToolTip": "Trade\\WindowProduct.xaml.cs",
+              "ViewState": "AgIAABcBAAAAAAAAAAAAADYBAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T19:35:01.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WindowProduct.xaml",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Trade\\Trade\\WindowProduct.xaml",
+              "RelativeDocumentMoniker": "Trade\\WindowProduct.xaml",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Trade\\Trade\\WindowProduct.xaml",
+              "RelativeToolTip": "Trade\\WindowProduct.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-03T19:33:15.282Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

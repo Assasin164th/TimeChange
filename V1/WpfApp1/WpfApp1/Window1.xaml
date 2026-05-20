@@ -1,0 +1,29 @@
+﻿<Window x:Class="WpfApp1.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="Калькулятор2" Height="470" Width="840">
+    <Grid Background="#FF4A4A4A" Height="450">
+        <Grid>
+            <TextBox x:Name="NamMain" Margin="300,104,300,317" TextWrapping="Wrap" MaxLength="10" Text="" Width="200" RenderTransformOrigin="0.527,0.209" Height="29" TextChanged="NamMain_TextChanged" FontSize="22" Background="#FF777777" Foreground="#FF3DFBFF"/>
+            <TextBlock Margin="314,66,318,351" TextWrapping="Wrap" Text="Введите число: " RenderTransformOrigin="1.909,0.608" Height="33" Width="168" FontSize="24" Foreground="White"/>
+            <TextBlock x:Name="Result_1" Margin="350,138,348,282" TextWrapping="Wrap" Text="Результат:" Width="101" Height="30" FontSize="20" Foreground="White" />
+            <TextBlock Margin="212,10,210,399" TextWrapping="Wrap" Text="Действия с одним числом" FontSize="30" Foreground="White" TextAlignment="Center" FontFamily="Arial"/>
+            <TextBlock x:Name="Result" Margin="274,173,274,243" TextWrapping="Wrap" Text="?" Height="34" Width="252" FontSize="20" TextAlignment="Center" Foreground="#FF00FFBF"/>
+        </Grid>
+        <Grid Height="200" Margin="225,199,225,51">
+            <Button Content="10 -> 2" Margin="86,131,234,29" Click="Button_Click" Height="40" Width="50" Background="#FF8E8E8E" Foreground="#FF00FFBF" FontFamily="Yu Gothic"/>
+            <Button Content="10 -> 8" Margin="147,131,147,29" Click="Button_Click_1" Height="40" Width="76" Foreground="#FF00FFBF" Background="#FF8E8E8E" FontFamily="Yu Gothic"/>
+            <Button Content="10 -> 16" Margin="238,131,82,29" Click="Button_Click_2" Height="40" Width="50" Foreground="#FF00FFBF" Background="#FF8E8E8E" FontFamily="Yu Gothic"/>
+            <Button x:Name="Koren" Content="√" Margin="76,80,224,80" RenderTransformOrigin="-0.069,-0.507" Height="40" Width="50" Click="Button_Click_5" FontSize="24" Foreground="#FF00FFBF" Background="#FF8E8E8E" FontFamily="Yu Gothic"/>
+            <Button Content="!" RenderTransformOrigin="-0.069,-0.507" Height="40" Width="76" FontSize="24" Click="Button_Click_4" Foreground="#FF00FFBF" Background="#FF8E8E8E" FontFamily="Yu Gothic"/>
+            <Button x:Name="Cos" Content="Cos" Margin="76,29,224,131" RenderTransformOrigin="-0.069,-0.507" Height="40" Width="50" Click="Cos_Click" FontSize="24" Foreground="#FF00FFBF" Background="#FF8E8E8E" FontFamily="Yu Gothic"/>
+            <Button x:Name="Sin" Content="Sin" Margin="228,29,72,131" RenderTransformOrigin="-0.069,-0.507" Height="40" Width="50" Click="Sin_Click" FontSize="24" Background="#FF8E8E8E" Foreground="#FF00FFBF" FontFamily="Yu Gothic"/>
+            <Button x:Name="Tg" Content="Tg" Margin="228,80,72,80" RenderTransformOrigin="-0.069,-0.507" Height="40" Width="50" Click="Tg_Click" FontSize="24" Foreground="#FF00FFBF" Background="#FF8E8E8E" FontFamily="Yu Gothic"/>
+            <Button Content="C" Margin="137,29,137,131" RenderTransformOrigin="1.806,0.741" Height="40" Width="76" Click="Button_Click_3" Foreground="#FF00FFBF" Background="#FF8E8E8E" FontSize="24" FontFamily="Yu Gothic"/>
+        </Grid>
+    </Grid>
+</Window>

@@ -1,0 +1,67 @@
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.SuggestedBindingRedirects.cache
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\obj\Debug\App.g.cs
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\ЧижиковДВ\source\repos\WpfApp1\WpfApp1\obj\Debug\WpfApp1.pdb
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\obj\Debug\Window1.g.cs
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\obj\Debug\App.g.cs
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\obj\Debug\Window1.baml
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\DIAMON\Desktop\Новая папка (24)\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.pdb
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\obj\Debug\Window1.g.cs
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\obj\Debug\App.g.cs
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\obj\Debug\Window1.baml
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\Last Guardian\source\repos\WpfApp1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.pdb
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\obj\Debug\Window1.g.cs
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\obj\Debug\App.g.cs
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\obj\Debug\Window1.baml
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\Last Guardian\source\repos\V1\WpfApp1\WpfApp1\obj\Debug\WpfApp1.pdb

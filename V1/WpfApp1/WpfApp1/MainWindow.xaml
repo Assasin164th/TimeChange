@@ -1,0 +1,26 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="Калькулятор" Height="470" Width="820">
+    <Grid Height="450" ShowGridLines="True" UseLayoutRounding="True" Background="#FF4A4A4A">
+        <Button x:Name="plus"  Content="+" RenderTransformOrigin="-0.069,-0.507" Height="40" Width="50" Click="plus_Click" FontSize="24" Background="#FF8E8E8E" Foreground="#FF00FFBF" FontFamily="Yu Gothic"/>
+        <Button  x:Name="Division" Content="/" Margin="290,260,460,150" RenderTransformOrigin="-0.069,-0.507" Height="40" Width="50" Click="Division_Click" FontSize="24" Background="#FF8E8E8E" Foreground="#FF00FFBF" FontFamily="Yu Gothic"/>
+        <Button x:Name="minus" Content="-" Margin="290,205,460,205" RenderTransformOrigin="-0.069,-0.507" Height="40" Width="50" Click="minus_Click" FontSize="24" Foreground="#FF00FFBF" Background="#FF8E8E8E" FontFamily="Yu Gothic"/>
+        <Button Content="%" Margin="375,260,375,150" RenderTransformOrigin="-0.069,-0.507" Height="40" Width="50" Click="Button_Click" FontSize="24" Background="#FF8E8E8E" Foreground="#FF00FFBF" FontFamily="Yu Gothic"/>
+        <TextBox  x:Name="Nam1" Margin="184,97,484,328" TextWrapping="Wrap" Text="" Width="152" Height="25" TextChanged="TextBox_TextChanged" FontSize="18" Foreground="#FF3DFBFF" Background="#FF777777" />
+        <TextBox x:Name="Nam2" Margin="484,97,184,328" TextWrapping="Wrap" Text="" Width="152" Height="25" TextChanged="TextBox_TextChanged_1" FontSize="18" Background="#FF777777" Foreground="#FF3DFBFF" />
+        <TextBlock HorizontalAlignment="Center" Margin="0,110,0,0" TextWrapping="Wrap" Text="Результат:" VerticalAlignment="Top" Width="100" Height="30" FontSize="20" TextAlignment="Center" Foreground="White" />
+        <Button Content="С" Margin="375,315,375,95" RenderTransformOrigin="-0.069,-0.507" Height="40" Width="50" Click="Button_Click_2" FontSize="24" Background="#FF8E8E8E" Foreground="#FF00FFBF" FontFamily="Yu Gothic"/>
+        <Button Content="Xᵞ" Margin="456,260,294,150" RenderTransformOrigin="-0.069,-0.507" Height="40" Width="50" FontSize="24" Click="Button_Click_3" Background="#FF8E8E8E" Foreground="#FF00FFBF" FontFamily="Yu Gothic"/>
+        <Button x:Name="Multiplication" Content="*" Margin="456,205,294,205" RenderTransformOrigin="-0.069,-0.507" Height="40" Width="50" Click="Multiplication_Click" FontSize="24" Background="#FF8E8E8E" Foreground="#FF00FFBF" FontFamily="Yu Gothic"/>
+        <TextBlock x:Name="Result_Copy" Margin="206,62,506,358" TextWrapping="Wrap" Width="88" Height="30" FontSize="20" RenderTransformOrigin="-0.75,0.612" TextAlignment="Center" Foreground="White"><Run Language="ru-ru" Text="Число 1"/><Run Text=":"/></TextBlock>
+        <TextBlock x:Name="Result_Copy1" Margin="508,62,208,358" TextWrapping="Wrap" Width="84" Height="30" FontSize="20" TextAlignment="Center" Foreground="White"><Run Language="ru-ru" Text="Число 2"/><Run Text=":"/></TextBlock>
+        <Button Content="Действия с одним числом" Margin="290,383,294,27" Height="40" Width="216" FontSize="16" Click="Button_Click_5" Background="#FF868686" Foreground="White"/>
+        <TextBlock Margin="190,10,190,393" TextWrapping="Wrap" Text="Действия с двумя числами" FontSize="30" TextAlignment="Center" Foreground="White"/>
+        <TextBlock x:Name="Result" Margin="274,145,274,271" TextWrapping="Wrap" Text="?" Height="34" Width="252" FontSize="20" TextAlignment="Center" Foreground="#FF00FFBF"/>
+    </Grid>
+</Window>

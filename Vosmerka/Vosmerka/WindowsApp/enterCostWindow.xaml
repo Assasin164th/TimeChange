@@ -1,0 +1,27 @@
+﻿<Window x:Class="Vosmerka.WindowsApp.enterCostWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Vosmerka.WindowsApp"
+        mc:Ignorable="d"
+        Title="Изменение цены" Height="220" Width="400">
+    <Grid>
+        
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="152"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Image Source="/Resources/Восьмерка.png" VerticalAlignment="Top"/>
+        <StackPanel Orientation="Vertical" VerticalAlignment="Bottom">
+            <Button x:Name="Exit" Content="Выход" Click="Exit_Click"/>
+        </StackPanel>
+
+        <StackPanel Grid.Column="1" Orientation="Vertical">
+            <TextBox x:Name="CostTextBox" Margin="0, 20, 0, 0"/>
+            <Button Content="Изменить" Margin="0, 10, 0, 0" Click="Button_Click"/>
+        </StackPanel>
+
+    </Grid>
+</Window>

@@ -1,0 +1,246 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|c:\\users\\last guardian\\source\\repos\\vosmerka\\vosmerka\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|c:\\users\\last guardian\\source\\repos\\vosmerka\\vosmerka\\classes\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\classes\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\windowsapp\\materialwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\windowsapp\\materialwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\materialtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\materialtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\windowsapp\\materialwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\windowsapp\\materialwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\windowsapp\\editmaterial.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\windowsapp\\editmaterial.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\windowsapp\\editmaterial.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\windowsapp\\editmaterial.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\windowsapp\\editproductwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\windowsapp\\editproductwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\windowsapp\\editproductwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\windowsapp\\editproductwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\windowsapp\\entercostwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\windowsapp\\entercostwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\windowsapp\\entercostwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\windowsapp\\entercostwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Core.cs",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\classes\\Core.cs",
+              "RelativeDocumentMoniker": "Vosmerka\\classes\\Core.cs",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\classes\\Core.cs",
+              "RelativeToolTip": "Vosmerka\\classes\\Core.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T18:18:00.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Material.cs",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\Material.cs",
+              "RelativeDocumentMoniker": "Vosmerka\\Material.cs",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\Material.cs",
+              "RelativeToolTip": "Vosmerka\\Material.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:15:09.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MaterialType.cs",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\MaterialType.cs",
+              "RelativeDocumentMoniker": "Vosmerka\\MaterialType.cs",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\MaterialType.cs",
+              "RelativeToolTip": "Vosmerka\\MaterialType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:15:05.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductType.cs",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\ProductType.cs",
+              "RelativeDocumentMoniker": "Vosmerka\\ProductType.cs",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\ProductType.cs",
+              "RelativeToolTip": "Vosmerka\\ProductType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T15:41:25.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EditProductWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\EditProductWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Vosmerka\\WindowsApp\\EditProductWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\EditProductWindow.xaml.cs",
+              "RelativeToolTip": "Vosmerka\\WindowsApp\\EditProductWindow.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAGgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T15:19:23.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditProductWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\EditProductWindow.xaml",
+              "RelativeDocumentMoniker": "Vosmerka\\WindowsApp\\EditProductWindow.xaml",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\EditProductWindow.xaml",
+              "RelativeToolTip": "Vosmerka\\WindowsApp\\EditProductWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T15:19:09.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "enterCostWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\enterCostWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Vosmerka\\WindowsApp\\enterCostWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\enterCostWindow.xaml.cs",
+              "RelativeToolTip": "Vosmerka\\WindowsApp\\enterCostWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswC0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T14:46:06.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "enterCostWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\enterCostWindow.xaml",
+              "RelativeDocumentMoniker": "Vosmerka\\WindowsApp\\enterCostWindow.xaml",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\enterCostWindow.xaml",
+              "RelativeToolTip": "Vosmerka\\WindowsApp\\enterCostWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T14:43:03.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Vosmerka\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\MainWindow.xaml",
+              "RelativeToolTip": "Vosmerka\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-29T18:39:00.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Vosmerka\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Vosmerka\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAowBEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:00:28.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MaterialWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\MaterialWindow.xaml",
+              "RelativeDocumentMoniker": "Vosmerka\\WindowsApp\\MaterialWindow.xaml",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\MaterialWindow.xaml",
+              "RelativeToolTip": "Vosmerka\\WindowsApp\\MaterialWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-31T12:42:45.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MaterialWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\MaterialWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Vosmerka\\WindowsApp\\MaterialWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\MaterialWindow.xaml.cs",
+              "RelativeToolTip": "Vosmerka\\WindowsApp\\MaterialWindow.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:49:56.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditMaterial.xaml",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\EditMaterial.xaml",
+              "RelativeDocumentMoniker": "Vosmerka\\WindowsApp\\EditMaterial.xaml",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\EditMaterial.xaml",
+              "RelativeToolTip": "Vosmerka\\WindowsApp\\EditMaterial.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-01T16:43:49.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EditMaterial.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\EditMaterial.xaml.cs",
+              "RelativeDocumentMoniker": "Vosmerka\\WindowsApp\\EditMaterial.xaml.cs",
+              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\WindowsApp\\EditMaterial.xaml.cs",
+              "RelativeToolTip": "Vosmerka\\WindowsApp\\EditMaterial.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:46:53.355Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
