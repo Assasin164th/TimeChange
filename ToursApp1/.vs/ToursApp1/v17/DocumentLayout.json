@@ -1,49 +1,49 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\",
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\toursapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|c:\\users\\last guardian\\source\\repos\\toursapp1\\toursapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\toursapp1\\windows\\addwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\windows\\addwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\toursapp1\\windows\\edithotelwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\toursapp1\\windows\\edithotelwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\windows\\edithotelwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\toursapp1\\windows\\addwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\toursapp1\\windows\\addwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
       "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\windows\\addwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\toursapp1\\windows\\commentswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
-      "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\windows\\commentswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\toursapp1\\windows\\addwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\windows\\addwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\toursapp1\\windows\\commentswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\windows\\commentswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\toursapp1\\windows\\edithotelwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\toursapp1\\windows\\edithotelwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
       "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\windows\\edithotelwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\toursapp1\\windows\\hotelwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\toursapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|c:\\users\\\u043C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u043D\u0441\\desktop\\\u0441\u0442\u0430\u0440\u044B\u0435\\timechange\\toursapp1\\toursapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\toursapp1\\windows\\commentswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\windows\\commentswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\toursapp1\\windows\\commentswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\windows\\commentswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\toursapp1\\windows\\hotelwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
       "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\windows\\hotelwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\toursapp1\\windows\\hotelwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\toursapp1\\windows\\hotelwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\windows\\hotelwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\toursapp1\\tour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\toursapp1\\tour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D14716DC-2FDF-4957-A357-D3CF13058D0A}|ToursApp1\\ToursApp1.csproj|solutionrelative:toursapp1\\tour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -54,7 +54,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,35 +62,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "CommentsWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\CommentsWindow.xaml.cs",
-              "RelativeDocumentMoniker": "ToursApp1\\Windows\\CommentsWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\CommentsWindow.xaml.cs",
-              "RelativeToolTip": "ToursApp1\\Windows\\CommentsWindow.xaml.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-07T22:23:19.651Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CommentsWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\CommentsWindow.xaml",
-              "RelativeDocumentMoniker": "ToursApp1\\Windows\\CommentsWindow.xaml",
-              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\CommentsWindow.xaml",
-              "RelativeToolTip": "ToursApp1\\Windows\\CommentsWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-05-07T22:23:15.948Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 8,
               "Title": "HotelWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\HotelWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\HotelWindow.xaml.cs",
               "RelativeDocumentMoniker": "ToursApp1\\Windows\\HotelWindow.xaml.cs",
               "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\HotelWindow.xaml.cs*",
-              "RelativeToolTip": "ToursApp1\\Windows\\HotelWindow.xaml.cs*",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\HotelWindow.xaml.cs*",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-05-07T21:18:54.606Z"
@@ -99,66 +76,70 @@
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "HotelWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\HotelWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\HotelWindow.xaml",
               "RelativeDocumentMoniker": "ToursApp1\\Windows\\HotelWindow.xaml",
-              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\HotelWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\HotelWindow.xaml",
               "RelativeToolTip": "ToursApp1\\Windows\\HotelWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-05-07T21:18:50.112Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 3,
               "Title": "EditHotelWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\EditHotelWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\EditHotelWindow.xaml.cs",
               "RelativeDocumentMoniker": "ToursApp1\\Windows\\EditHotelWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\EditHotelWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\EditHotelWindow.xaml.cs",
               "RelativeToolTip": "ToursApp1\\Windows\\EditHotelWindow.xaml.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-28T22:40:48.995Z"
+              "WhenOpened": "2025-04-28T22:40:48.995Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "EditHotelWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\EditHotelWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\EditHotelWindow.xaml",
               "RelativeDocumentMoniker": "ToursApp1\\Windows\\EditHotelWindow.xaml",
-              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\EditHotelWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\EditHotelWindow.xaml",
               "RelativeToolTip": "ToursApp1\\Windows\\EditHotelWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-04-28T22:37:37.963Z"
+              "WhenOpened": "2025-04-28T22:37:37.963Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "AddWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\AddWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\AddWindow.xaml.cs",
               "RelativeDocumentMoniker": "ToursApp1\\Windows\\AddWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\AddWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\AddWindow.xaml.cs",
               "RelativeToolTip": "ToursApp1\\Windows\\AddWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACsAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-28T21:15:08.036Z"
+              "WhenOpened": "2025-04-28T21:15:08.036Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "AddWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\AddWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\AddWindow.xaml",
               "RelativeDocumentMoniker": "ToursApp1\\Windows\\AddWindow.xaml",
-              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Windows\\AddWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\AddWindow.xaml",
               "RelativeToolTip": "ToursApp1\\Windows\\AddWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-04-28T21:15:00.431Z"
+              "WhenOpened": "2025-04-28T21:15:00.431Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
               "Title": "Tour.cs",
-              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Tour.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Tour.cs",
               "RelativeDocumentMoniker": "ToursApp1\\Tour.cs",
-              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\Tour.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Tour.cs",
               "RelativeToolTip": "ToursApp1\\Tour.cs",
               "ViewState": "AgIAAC0AAAAAAAAAAAASwE0AAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -166,11 +147,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\MainWindow.xaml",
               "RelativeDocumentMoniker": "ToursApp1\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\MainWindow.xaml",
               "RelativeToolTip": "ToursApp1\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-03-14T20:02:25.503Z",
@@ -178,16 +159,39 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "ToursApp1\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\ToursApp1\\ToursApp1\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\MainWindow.xaml.cs",
               "RelativeToolTip": "ToursApp1\\MainWindow.xaml.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAAACEAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAADcAAAAAAAAAAAAowCEAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-03-14T20:02:24.92Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CommentsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\CommentsWindow.xaml",
+              "RelativeDocumentMoniker": "ToursApp1\\Windows\\CommentsWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\CommentsWindow.xaml",
+              "RelativeToolTip": "ToursApp1\\Windows\\CommentsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-07T22:23:15.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CommentsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\CommentsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ToursApp1\\Windows\\CommentsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u043B\u0435\u0446\u043E\u0432\u041D\u0421\\Desktop\\\u0421\u0442\u0430\u0440\u044B\u0435\\TimeChange\\ToursApp1\\ToursApp1\\Windows\\CommentsWindow.xaml.cs",
+              "RelativeToolTip": "ToursApp1\\Windows\\CommentsWindow.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T22:23:19.651Z"
             }
           ]
         }

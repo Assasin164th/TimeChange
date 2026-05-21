@@ -3,15 +3,15 @@
   "WorkspaceRootPath": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|c:\\users\\last guardian\\source\\repos\\vosmerka\\vosmerka\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|c:\\users\\last guardian\\source\\repos\\vosmerka\\vosmerka\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|c:\\users\\last guardian\\source\\repos\\vosmerka\\vosmerka\\classes\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\vosmerka\\classes\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E3DA9E2D-FF1D-41D3-ABAF-FF40544AC4CF}|Vosmerka\\Vosmerka.csproj|solutionrelative:vosmerka\\classes\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -82,8 +82,7 @@
               "RelativeToolTip": "Vosmerka\\classes\\Core.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-15T18:18:00.024Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-15T18:18:00.024Z"
             },
             {
               "$type": "Document",
@@ -176,8 +175,7 @@
               "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\MainWindow.xaml",
               "RelativeToolTip": "Vosmerka\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-29T18:39:00.347Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-29T18:39:00.347Z"
             },
             {
               "$type": "Document",
@@ -187,7 +185,7 @@
               "RelativeDocumentMoniker": "Vosmerka\\MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\Last Guardian\\source\\repos\\Vosmerka\\Vosmerka\\MainWindow.xaml.cs",
               "RelativeToolTip": "Vosmerka\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAN0AAAAAAAAAAAAowBEBAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAgwBEBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-23T14:00:28.955Z",
               "EditorCaption": ""
